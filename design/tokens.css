@@ -1,0 +1,23 @@
+/* klab365 design tokens. Light is the default; set data-theme="dark" on <html> for dark. */
+:root {
+  color-scheme: light;
+  --bg: #f4f8fa;
+  --panel: #e0ecf0;
+  --ink: #0b2029;
+  --soft: #455c66;
+  --line: #bdd0d7;
+  --accent: #006a80;
+  --on-accent: #ffffff;
+  --font-display: 'JetBrains Mono', ui-monospace, monospace;
+  --font-body: 'Source Sans 3', system-ui, sans-serif;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #091a21;
+  --panel: #102a34;
+  --ink: #e6f1f4;
+  --soft: #9db6bf;
+  --line: #25444f;
+  --accent: #45cbd6;
+  --on-accent: #06171d;
+}
